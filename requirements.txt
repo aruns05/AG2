@@ -1,0 +1,6 @@
+ag2[gemini,rag]
+python-dotenv
+fastmcp
+requests
+google-cloud-aiplatform
+dotenv
